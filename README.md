@@ -72,9 +72,79 @@ $ qa inspect --target release
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,java,selenium,git,github,githubactions,maven&theme=dark" alt="JavaScript, TypeScript, Java, Selenium, Git, GitHub, GitHub Actions, Maven" />
+<table>
+<tr>
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright"/><br/>
+<sub><b>Playwright</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=selenium&theme=dark" width="48" height="48" alt="Selenium"/><br/>
+<sub><b>Selenium</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript"/><br/>
+<sub><b>JavaScript</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript"/><br/>
+<sub><b>TypeScript</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="Java"/><br/>
+<sub><b>Java</b></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman"/><br/>
+<sub><b>Postman</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://cdn.simpleicons.org/k6/7D64FF" width="48" height="48" alt="k6"/><br/>
+<sub><b>k6</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions"/><br/>
+<sub><b>GitHub Actions</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="48" height="48" alt="Jira"/><br/>
+<sub><b>Jira</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL"/><br/>
+<sub><b>MySQL</b></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git"/><br/>
+<sub><b>Git</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub"/><br/>
+<sub><b>GitHub</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=maven&theme=dark" width="48" height="48" alt="Maven"/><br/>
+<sub><b>Maven</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma"/><br/>
+<sub><b>Figma</b></sub>
+</td>
+<td align="center" width="120">
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code"/><br/>
+<sub><b>VS Code</b></sub>
+</td>
+</tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=postman,mysql,figma,vscode,html&theme=dark" alt="Postman, MySQL, Figma, VS Code, HTML" />
+![Playwright MCP](https://img.shields.io/badge/Playwright_MCP-AI_Assisted-53F5C7?style=for-the-badge)
+![TestNG](https://img.shields.io/badge/TestNG-Testing-FFCE68?style=for-the-badge)
+![Allure](https://img.shields.io/badge/Allure-Reporting-D4A5FF?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-Web-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 </div>
 
