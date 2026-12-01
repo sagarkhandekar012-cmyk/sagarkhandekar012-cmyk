@@ -68,47 +68,45 @@ $ qa inspect --target release
 
 ## 04 / Technology arsenal
 
+<img src="./assets/arsenal.svg" width="100%" alt="Product QA, automation, API and performance, AI and delivery technology modules" />
+
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,ts,java,selenium,git,github,githubactions,maven&theme=dark" alt="JavaScript, TypeScript, Java, Selenium, Git, GitHub, GitHub Actions, Maven" />
 
 <img src="https://skillicons.dev/icons?i=postman,mysql,figma,vscode,html&theme=dark" alt="Postman, MySQL, Figma, VS Code, HTML" />
 
-![Playwright](https://img.shields.io/badge/Playwright-E2E-12332C?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-AI_ASSISTED-302450?style=for-the-badge)
-![k6](https://img.shields.io/badge/k6-PERFORMANCE-302450?style=for-the-badge&logo=k6)
-![TestNG](https://img.shields.io/badge/TestNG-JAVA_QA-243247?style=for-the-badge)
-![Allure](https://img.shields.io/badge/Allure-REPORTING-243247?style=for-the-badge)
-![Jira](https://img.shields.io/badge/Jira-DEFECTS-243247?style=for-the-badge&logo=jira)
-
 </div>
 
 ## 05 / Career telemetry
 
-| Milestone | Progress |
+<img src="./assets/timeline.svg" width="100%" alt="2024 BCA; December 2025 software tester; 2026 Playwright, CI, k6; next AI and performance testing; IBM SQL certification" />
+
+<details>
+<summary><b>Open my QA playbook / sample release investigation</b></summary>
+
+> Illustrative scenario: A customer books a service through a multi-role application.
+
+| Risk | What I would verify |
 | --- | --- |
-| 2024 | BCA completed |
-| Dec 2025 | Joined as a Software Tester |
-| 2026 | Playwright POM, GitHub Actions CI, k6, MCP-assisted testing |
-| Certification | SQL and Relational Databases — IBM Skills Network / Cognitive Class |
-| Next frontier | Deeper automation, performance engineering and AI testing |
+| Booking logic | Availability, slot selection, duplicate bookings and cancellation |
+| Payment | Success, failure, retry, tax and currency precision |
+| Permissions | Customer, provider and administrator access boundaries |
+| Regression | Related booking, notification and payment flows |
+| Automation | Stable end-to-end scenarios with Playwright POM |
 
-## 06 / Release notes
+</details>
 
-```diff
-+ Manual and automation testing
-+ Curiosity for complex business logic
-+ API testing and performance testing practice
-+ AI-assisted test generation
-! Known issue: Still available for the next QA opportunity
-```
+## 06 / Next mission
+
+<img src="./assets/next-mission.svg" width="100%" alt="Let's ship software worth trusting. Open to work, immediate joiner, Mumbai India." />
 
 <div align="center">
 
-**Let's ship software worth trusting.**
+<a href="https://linkedin.com/in/sagar-khandekar-623m"><img src="./assets/connect.svg" width="32%" alt="LinkedIn — Let's connect" /></a>
+<a href="mailto:sagarkhandekar012@gmail.com"><img src="./assets/contact.svg" width="32%" alt="Email — Start a conversation" /></a>
+<a href="https://github.com/sagarkhandekar012-cmyk?tab=repositories"><img src="./assets/explore.svg" width="32%" alt="GitHub — Explore my work" /></a>
 
-[Connect on LinkedIn](https://linkedin.com/in/sagar-khandekar-623m) · [Send an email](mailto:sagarkhandekar012@gmail.com) · [View contributions](https://github.com/sagarkhandekar012-cmyk)
-
-<sub>QA MISSION CONTROL / Designed around real testing work, not fictional metrics.</sub>
+<sub>QA MISSION CONTROL / Evidence over assumptions. Quality over shortcuts.</sub>
 
 </div>
