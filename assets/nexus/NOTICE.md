@@ -1,0 +1,1 @@
+Playwright icon sourced from https://github.com/devicons/devicon/blob/master/icons/playwright/playwright-original.svg. Devicon license is included in DEVICON-LICENSE.txt. Other SVG dashboard assets are original profile artwork. Product logos remain the property of their respective owners.
