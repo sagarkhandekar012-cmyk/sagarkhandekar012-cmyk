@@ -34,7 +34,7 @@ My current focus is Playwright with TypeScript, maintainable Page Object Models,
 | Reporting and data | Allure, Playwright HTML reports, SQL and relational database fundamentals |
 | Performance practice | k6, virtual users, GET and POST requests |
 | Tools | Git, GitHub, Node.js, npm, Maven, VS Code, Figma |
-| Exploring | OWASP ZAP fundamentals, Android Studio and emulator-based testing, deeper AI testing and performance engineering |
+| Exploring | OWASP ZAP fundamentals, deeper AI testing and performance engineering |
 
 </details>
 
@@ -114,7 +114,6 @@ Professional and private work is represented by general skills only; private app
 <td align="center" width="145"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="46" height="46" alt="Jira"/><br/><sub><b>Jira</b></sub></td>
 <td align="center" width="145"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="46" height="46" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
 <td align="center" width="145"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="46" height="46" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="46" height="46" alt="Android Studio"/><br/><sub><b>Android Studio</b></sub></td>
 </tr>
 </table>
 
