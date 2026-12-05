@@ -63,21 +63,22 @@ I use Playwright MCP and Copilot Agent mode to assist test generation. The goal 
 
 <div align="center">
 
-<a href="https://github.com/sagarkhandekar012-cmyk/readyPlaywright-"><img src="./assets/nexus/project-pw.svg" width="49%" alt="Playwright Test Lab — Automation • GitHub Actions • Allure" /></a>
-<a href="https://github.com/sagarkhandekar012-cmyk/K6_loadTesting"><img src="./assets/nexus/project-load.svg" width="49%" alt="k6 Load Testing — Virtual users • GET / POST" /></a>
-<a href="https://github.com/sagarkhandekar012-cmyk/webwhatsapptest"><img src="./assets/nexus/project-selenium.svg" width="49%" alt="WhatsApp Web Testing — Java • Selenium • TestNG" /></a>
-<a href="https://github.com/sagarkhandekar012-cmyk/manual_testcases_on_bigsunpage"><img src="./assets/nexus/project-manual.svg" width="49%" alt="Manual QA Casebook — Website testing • documented scenarios" /></a>
+<a href="./showcase/playwright-mcp.md"><img src="./assets/nexus/project-mcp.svg" width="49%" alt="Playwright MCP — AI-assisted automation, TypeScript and POM; public architecture overview" /></a>
+<a href="https://github.com/sagarkhandekar012-cmyk/readyPlaywright-"><img src="./assets/nexus/project-pw.svg" width="49%" alt="Playwright CI/CD — E2E automation, GitHub Actions and Allure" /></a>
+<a href="https://github.com/sagarkhandekar012-cmyk/K6_loadTesting"><img src="./assets/nexus/project-load.svg" width="49%" alt="k6 Load Testing — Virtual users and HTTP requests" /></a>
+<a href="https://github.com/sagarkhandekar012-cmyk/webwhatsapptest"><img src="./assets/nexus/project-selenium.svg" width="49%" alt="WhatsApp Web Testing — Java, Selenium and TestNG" /></a>
 
 </div>
 
-- [Playwright Test Lab](https://github.com/sagarkhandekar012-cmyk/readyPlaywright-) — end-to-end tests, GitHub Actions and Allure reporting.
+- [Playwright MCP — AI-assisted automation](./showcase/playwright-mcp.md) — MCP-first browser exploration, verified locators, TypeScript Page Objects and human-reviewed tests. Public architecture overview; implementation repository is private.
+- [Playwright CI/CD Lab](https://github.com/sagarkhandekar012-cmyk/readyPlaywright-) — end-to-end automation, GitHub Actions and Allure reporting.
 - [k6 Load Testing](https://github.com/sagarkhandekar012-cmyk/K6_loadTesting) — virtual users and HTTP request scripts.
-- [WhatsApp Web Testing](https://github.com/sagarkhandekar012-cmyk/webwhatsapptest) — Selenium, Java and TestNG practice.
-- [Manual QA Casebook](https://github.com/sagarkhandekar012-cmyk/manual_testcases_on_bigsunpage) — documented manual test cases.
+- [WhatsApp Web Testing](https://github.com/sagarkhandekar012-cmyk/webwhatsapptest) — Selenium, Java and TestNG automation practice.
 
 <details>
 <summary><b>More public QA practice repositories</b></summary>
 
+- [Manual QA Casebook](https://github.com/sagarkhandekar012-cmyk/manual_testcases_on_bigsunpage) — documented manual test cases.
 - [Selenium practice](https://github.com/sagarkhandekar012-cmyk/sagar_pro)
 - [Java automation assignments](https://github.com/sagarkhandekar012-cmyk/seleniumjava-)
 - [Website testing exercises](https://github.com/sagarkhandekar012-cmyk/anudeep-assingnment)
@@ -85,7 +86,7 @@ I use Playwright MCP and Copilot Agent mode to assist test generation. The goal 
 
 </details>
 
-Professional and private work is represented by general skills only; private application details, credentials and test reports are not published here.
+Private application details, credentials and test reports are not published here.
 
 ## // Technology arsenal
 
