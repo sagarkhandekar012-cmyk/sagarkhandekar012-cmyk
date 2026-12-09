@@ -1,146 +1,412 @@
+<!-- Portfolio design reference: https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/ | README-only implementation. -->
 <div align="center">
 
-<img src="./assets/nexus/hero.svg" width="100%" alt="Sagar Khandekar — QA Nexus. Software Tester, automation and AI-assisted QA. Open to QA roles in Mumbai." />
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/favicon.svg" width="54" height="54" alt="SK logo"/></a>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/sagar-khandekar-623m)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-132B30?style=for-the-badge&logo=gmail&logoColor=53f5ce)](mailto:sagarkhandekar012@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-PROJECTS-1B2840?style=for-the-badge&logo=github)](https://github.com/sagarkhandekar012-cmyk?tab=repositories)
+**Sagar Rajaram Khandekar.**
+
+[About](#quality-across-the-entire-workflow) · [Skills](#skills--expertise) · [Work](#selected-professional-work) · [Automation](#from-test-cases-to-test-code) · [QA Lab](#dont-just-read-it-test-it) · [Contact](#lets-work-together)
 
 </div>
 
-## // Identity
-
-I am a **Software Tester and BCA graduate** focused on manual testing, Playwright automation, API testing and AI-assisted quality engineering. I test web and mobile applications, investigate business-logic gaps, report reproducible defects, retest fixes and automate repeatable scenarios.
-
-> **Evidence over assumptions. Quality over shortcuts.**
-
-My current focus is Playwright with TypeScript, maintainable Page Object Models, AI-assisted test generation with MCP, and reliable CI execution.
-
-## 01 / Capability matrix
-
-<img src="./assets/nexus/skills.svg" width="100%" alt="Manual QA, Playwright and Selenium automation, API and SQL, AI-assisted testing, GitHub Actions CI/CD, performance and security fundamentals" />
-
-<details>
-<summary><b>Expand complete skills inventory</b></summary>
-
-| Area | Skills and tools |
-| --- | --- |
-| Manual QA | Functional, smoke, sanity, regression, retesting, integration, exploratory, UI/UX, negative testing, boundary value analysis |
-| QA process | SDLC, STLC, Agile/Scrum, test scenarios, test cases, bug reporting, defect life cycle, severity and priority, Jira, Bugzilla |
-| Automation | Playwright, TypeScript, JavaScript, Selenium WebDriver, Java, TestNG, POM, hooks, assertions, locator strategies, cross-browser testing |
-| API testing | Postman collections, environments, variables, response scripts, status/body validation, login and OTP request chaining |
-| AI-assisted QA | Playwright MCP, GitHub Copilot Agent mode, VS Code, prompt/context design, verified selectors and human review |
-| CI/CD | GitHub Actions workflows, push/scheduled/manual/event triggers, concurrency, secrets, read-only smoke checks, gated execution, HTML reports and artifacts |
-| Reporting and data | Allure, Playwright HTML reports, SQL and relational database fundamentals |
-| Performance practice | k6, virtual users, GET and POST requests |
-| Tools | Git, GitHub, Node.js, npm, Maven, VS Code, Figma |
-| Exploring | OWASP ZAP fundamentals, deeper AI testing and performance engineering |
-
-</details>
-
-## 02 / Automation flight deck
-
-<img src="./assets/nexus/ci.svg" width="100%" alt="CI architecture: push, schedule, manual and event triggers; safety gate, secrets, concurrency; Chromium, Firefox, WebKit and HTML reports" />
-
-Recent hands-on work: cross-browser smoke testing, GitHub Actions triggers, safe execution defaults, test reports and artifact retention. I keep application credentials in secrets rather than source code and separate read-only checks from data-changing scenarios.
-
-## 03 / AI test engine
-
-<img src="./assets/nexus/mcp.svg" width="100%" alt="MCP workflow: explore, inspect actual DOM, generate page objects, run and review" />
-
-```text
-MCP-FIRST TEST GENERATION
-  explore the application
-  inspect real elements and behavior
-  generate verified selectors + page objects
-  execute assertions and review results
-  refine the test from evidence
-```
-
-I use Playwright MCP and Copilot Agent mode to assist test generation. The goal is maintainable automation grounded in actual application behavior, not invented selectors. AI output remains subject to human validation.
-
-## 04 / Project constellation
-
-<div align="center">
-
-<a href="./showcase/playwright-mcp.md"><img src="./assets/nexus/project-mcp.svg" width="49%" alt="Playwright MCP — AI-assisted automation, TypeScript and POM; public architecture overview" /></a>
-<a href="https://github.com/sagarkhandekar012-cmyk/readyPlaywright-"><img src="./assets/nexus/project-pw.svg" width="49%" alt="Playwright CI/CD — E2E automation, GitHub Actions and Allure" /></a>
-<a href="https://github.com/sagarkhandekar012-cmyk/K6_loadTesting"><img src="./assets/nexus/project-load.svg" width="49%" alt="k6 Load Testing — Virtual users and HTTP requests" /></a>
-<a href="https://github.com/sagarkhandekar012-cmyk/webwhatsapptest"><img src="./assets/nexus/project-selenium.svg" width="49%" alt="WhatsApp Web Testing — Java, Selenium and TestNG" /></a>
-
-</div>
-
-- [Playwright MCP — AI-assisted automation](./showcase/playwright-mcp.md) — MCP-first browser exploration, verified locators, TypeScript Page Objects and human-reviewed tests. Public architecture overview; implementation repository is private.
-- [Playwright CI/CD Lab](https://github.com/sagarkhandekar012-cmyk/readyPlaywright-) — end-to-end automation, GitHub Actions and Allure reporting.
-- [k6 Load Testing](https://github.com/sagarkhandekar012-cmyk/K6_loadTesting) — virtual users and HTTP request scripts.
-- [WhatsApp Web Testing](https://github.com/sagarkhandekar012-cmyk/webwhatsapptest) — Selenium, Java and TestNG automation practice.
-
-<details>
-<summary><b>More public QA practice repositories</b></summary>
-
-- [Manual QA Casebook](https://github.com/sagarkhandekar012-cmyk/manual_testcases_on_bigsunpage) — documented manual test cases.
-- [Selenium practice](https://github.com/sagarkhandekar012-cmyk/sagar_pro)
-- [Java automation assignments](https://github.com/sagarkhandekar012-cmyk/seleniumjava-)
-- [Website testing exercises](https://github.com/sagarkhandekar012-cmyk/anudeep-assingnment)
-- [Playwright practice](https://github.com/sagarkhandekar012-cmyk/testing_playeright)
-
-</details>
-
-Private application details, credentials and test reports are not published here.
-
-## // Technology arsenal
-
-<div align="center">
+---
 
 <table>
 <tr>
-<td align="center" width="145"><img src="./assets/nexus/playwright.svg" width="46" height="46" alt="Playwright"/><br/><sub><b>Playwright</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="46" height="46" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="46" height="46" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=selenium&theme=dark" width="46" height="46" alt="Selenium"/><br/><sub><b>Selenium</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="46" height="46" alt="Java"/><br/><sub><b>Java</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="46" height="46" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="145"><img src="https://cdn.simpleicons.org/k6/7D64FF" width="46" height="46" alt="k6"/><br/><sub><b>k6</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="46" height="46" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="46" height="46" alt="Git"/><br/><sub><b>Git</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="46" height="46" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="46" height="46" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="46" height="46" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="46" height="46" alt="Maven"/><br/><sub><b>Maven</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="46" height="46" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
-<td align="center" width="145"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="46" height="46" alt="Jira"/><br/><sub><b>Jira</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="46" height="46" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
-<td align="center" width="145"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="46" height="46" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+<td width="57%" valign="middle">
+
+<sub><b>MANUAL TESTING / API TESTING / AUTOMATION TESTING</b></sub>
+
+<p><img src="https://img.shields.io/badge/Open%20to%20QA%20opportunities-009379?style=flat-square" alt="Open to QA opportunities" /></p>
+<h1>Software<br/>Tester.</h1>
+
+Hi, I'm **Sagar Rajaram Khandekar.** I have 1 year of professional QA experience at WDI Pvt. Ltd., testing web and mobile applications and building automation with Playwright and Selenium.
+
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/"><img src="https://img.shields.io/badge/View%20portfolio-2D2D2D?style=for-the-badge" alt="View portfolio" /></a> <a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/resume.pdf"><img src="https://img.shields.io/badge/Resume-009379?style=for-the-badge" alt="Resume" /></a>
+
+[Explore my work ↗](#from-test-cases-to-test-code)
+
+<sub>Mumbai, India · QA / Software Testing</sub>
+
+</td>
+<td width="43%" align="center" valign="middle">
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/social-preview.png" width="100%" alt="SK — Sagar Khandekar, Software Tester, official portfolio brand artwork"/></a>
+<br/><br/>
+<b>TEST. VERIFY. IMPROVE.</b><br/>
+<sub>QUALITY ENGINEERING / SK</sub>
+</td>
 </tr>
 </table>
 
-![Playwright MCP](https://img.shields.io/badge/Playwright_MCP-AI_ASSISTED-53F5CE?style=for-the-badge)
-![TestNG](https://img.shields.io/badge/TestNG-JAVA_QA-FFCF77?style=for-the-badge)
-![Allure](https://img.shields.io/badge/Allure-REPORTING-BCA3FF?style=for-the-badge)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-LEARNING-75BAFF?style=for-the-badge)
+<table>
+<tr>
+<td width="33%" align="center"><h2>1 year</h2><sub>QA experience</sub></td>
+<td width="33%" align="center"><h2>1,450+</h2><sub>Defects identified</sub></td>
+<td width="33%" align="center"><h2>4</h2><sub>Professional projects</sub></td>
+</tr>
+</table>
 
-</div>
+<sub>Professional highlights as reported on my <a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/">portfolio website</a>.</sub>
 
-## 05 / Career trajectory
+### Tools I work with
 
-<img src="./assets/nexus/journey.svg" width="100%" alt="2024 BCA, December 2025 software testing, 2026 automation and AI, next AI and quality engineering; IBM SQL credential" />
+<table>
+<tr>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/playwright.svg" width="40" height="40" alt="Playwright"/><br/><sub><b>Playwright</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/selenium.svg" width="40" height="40" alt="Selenium"/><br/><sub><b>Selenium</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/postman.svg" width="40" height="40" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/java.svg" width="40" height="40" alt="Java"/><br/><sub><b>Java</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/typescript.svg" width="40" height="40" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/githubactions.svg" width="40" height="40" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/jira.svg" width="40" height="40" alt="Jira"/><br/><sub><b>Jira</b></sub></td>
+<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/k6.svg" width="40" height="40" alt="k6"/><br/><sub><b>k6</b></sub></td>
+</tr>
+</table>
 
-**QA mindset:** Understand the business rule → design positive and negative scenarios → execute → log evidence → verify the fix → automate stable regression paths.
+---
 
-## 06 / Next mission
+<sub><b>01 / WHAT I DO</b></sub>
 
-<img src="./assets/nexus/footer.svg" width="100%" alt="Find the failure. Prove the fix. Automate the repeat. Open to QA opportunities in Mumbai." />
+## Skills & expertise
+
+Practical manual and API testing experience, hands-on browser automation, and growing AI-assisted testing and performance testing skills.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/AI%20%2F%20MCP-009379?style=flat-square" alt="AI / MCP" />
+<h3>AI-assisted testing</h3>
+<p>Playwright MCP · VS Code Copilot Agent Mode · AI prompts · MCP-first context files · verified browser interactions</p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/AUTOMATION-2D2D2D?style=flat-square" alt="AUTOMATION" />
+<h3>Test automation</h3>
+<p>Playwright · TypeScript / JavaScript · Page Object Model · hooks · assertions · Selenium WebDriver · Java · TestNG</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/QUALITY%20ENGINEERING-006C58?style=flat-square" alt="QUALITY ENGINEERING" />
+<h3>CI/CD & reporting</h3>
+<p>GitHub Actions · scheduled / push / manual / event triggers · secrets · concurrency · cross-browser smoke checks · HTML reports · Allure</p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/API%20%2F%20REST-D94F40?style=flat-square" alt="API / REST" />
+<h3>API testing · Postman</h3>
+<p>HTTP methods · status codes · JSON · authentication · request chaining · environments · variables · test scripts</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/PRODUCT%20QUALITY-9E5450?style=flat-square" alt="PRODUCT QUALITY" />
+<h3>Manual & functional QA</h3>
+<p>Test scenarios · functional · regression · retesting · integration · smoke · sanity · UI · boundary & negative testing · requirement review</p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/PERFORMANCE%20%2F%20DATA-2D2D2D?style=flat-square" alt="PERFORMANCE / DATA" />
+<h3>Performance, data & tools</h3>
+<p>k6 virtual users · GET / POST load scripts · SQL / MySQL basics · Jira · Bugzilla · Figma · Git · GitHub</p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Full technical toolkit ↗</b></summary>
+
+| Area | Tools and skills |
+| --- | --- |
+| Automation | Playwright, Selenium, TypeScript, JavaScript, Java, TestNG, POM, hooks, assertions, cross-browser testing |
+| AI-assisted testing | MCP-first browser exploration, context instructions, verified locators, Copilot Agent mode, human review |
+| Delivery | GitHub Actions, Git, secrets, concurrency, gated execution, read-only smoke checks, test artifacts |
+| API & data | Postman collections, environments, scripts, login and OTP chaining, SQL fundamentals |
+| QA process | SDLC, STLC, Agile/Scrum, defect lifecycle, severity, priority, test reporting, exploratory testing, black-box testing |
+| Tools | Jira, Bugzilla, Google Sheets, Figma, LambdaTest, VS Code, Node.js, npm, Maven |
+| Other languages | C / C++, HTML |
+| Learning | k6, OWASP ZAP fundamentals, deeper AI testing and performance engineering |
+
+</details>
+
+---
+
+<sub><b>02 / PROFESSIONAL PROJECTS</b></sub>
+
+## Selected professional work
+
+Public project summaries only — no client credentials, private URLs or proprietary code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/PROFESSIONAL%20QA%20%2F%2001-9E5450?style=flat-square" alt="PROFESSIONAL QA / 01" />
+<h3>AmozIT</h3>
+<p>Multi-role booking &amp; e-commerce platform.<br/><br/>End-to-end booking, role access, business rules and data consistency. Playwright automation with POM and hooks.</p>
+<p><b>Customer · Provider · Company Admin · Super Admin</b></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/PROFESSIONAL%20QA%20%2F%2002-D94F40?style=flat-square" alt="PROFESSIONAL QA / 02" />
+<h3>Kautilya Leadership Centre (KLC)</h3>
+<p>Multi-portal web platform.<br/><br/>Sprint-based UI, functional and integration testing; REST API validation with Postman.</p>
+<p><b>Admin · HR · Learner · Public</b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/PROFESSIONAL%20QA%20%2F%2003-2D2D2D?style=flat-square" alt="PROFESSIONAL QA / 03" />
+<h3>City Cards</h3>
+<p>E-commerce web &amp; mobile application.<br/><br/>Cart, checkout, account flows, compatibility and structured defect documentation.</p>
+<p><b>Web · Mobile</b></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/PROFESSIONAL%20QA%20%2F%2004-009379?style=flat-square" alt="PROFESSIONAL QA / 04" />
+<h3>MINGLAR</h3>
+<p>Web and mobile platform.<br/><br/>UI testing across device sizes and validation against Figma design specifications.</p>
+<p><b>Mobile UI · Figma validation</b></p>
+</td>
+</tr>
+</table>
+
+[Explore professional work on my portfolio ↗](https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/#work)
+
+---
+
+<sub><b>03 / AUTOMATION & GITHUB</b></sub>
+
+## From test cases to test code.
+
+<table>
+<tr>
+<td width="56%" valign="top">
+
+<img src="https://img.shields.io/badge/FEATURED%20%2F%20AI--ASSISTED%20QA-009379?style=flat-square" alt="FEATURED / AI-ASSISTED QA" />
+<h2>Playwright MCP</h2>
+
+**AI-assisted browser test generation with verified interactions.**
+
+TypeScript, Playwright MCP, VS Code Copilot Agent Mode, MCP-first context files and maintainable Page Objects.
+
+<img src="https://img.shields.io/badge/TypeScript-2D2D2D?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/Playwright%20MCP-006C58?style=flat-square" alt="Playwright MCP" /> <img src="https://img.shields.io/badge/POM-006C58?style=flat-square" alt="POM" /> <img src="https://img.shields.io/badge/Copilot-2D2D2D?style=flat-square" alt="Copilot" />
+
+[**View technical architecture ↗**](./showcase/playwright-mcp.md)
+
+<sub>Private implementation · public technical overview only.</sub>
+
+</td>
+<td width="44%" valign="top">
+
+<sub><b>WORKFLOW / MCP-FIRST</b></sub>
+
+```text
+01 Define scenario
+        ↓
+02 Inspect through MCP
+        ↓
+03 Generate verified POM
+        ↓
+04 Run, review & maintain
+```
+
+</td>
+</tr>
+</table>
+
+### Automated quality gates
+
+```text
+ PUSH / SCHEDULE / MANUAL / EVENT
+                  |
+       SECRETS + CONCURRENCY
+                  |
+        READ-ONLY SMOKE CHECKS
+          /       |        \
+    Chromium   Firefox    WebKit
+          \       |        /
+          HTML REPORT + ARTIFACTS
+```
+
+GitHub Actions workflows with safe execution defaults, secure secret handling, cross-browser testing and retained reports.
+
+### Repository explorer
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/GITHUB%2001-009379?style=flat-square" alt="GITHUB 01" />
+<h3>Playwright CI project</h3>
+<p>E2E tests, configuration, GitHub Actions and Allure reporting.</p>
+<p>Playwright · JavaScript · CI/CD<br/><a href="https://github.com/sagarkhandekar012-cmyk/readyPlaywright-"><b>View source ↗</b></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/GITHUB%2002-D94F40?style=flat-square" alt="GITHUB 02" />
+<h3>k6 load testing</h3>
+<p>Virtual-user scripts with GET and POST requests.</p>
+<p>JavaScript · k6<br/><a href="https://github.com/sagarkhandekar012-cmyk/K6_loadTesting"><b>View source ↗</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/GITHUB%2003-2D2D2D?style=flat-square" alt="GITHUB 03" />
+<h3>WhatsApp Web automation</h3>
+<p>Core UI, QR visibility, title and loading checks.</p>
+<p>Java · Selenium · TestNG<br/><a href="https://github.com/sagarkhandekar012-cmyk/webwhatsapptest"><b>View source ↗</b></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/GITHUB%2004-006C58?style=flat-square" alt="GITHUB 04" />
+<h3>Selenium Java practice</h3>
+<p>Browser automation exercises and assignment test cases.</p>
+<p>Java · Selenium · TestNG<br/><a href="https://github.com/sagarkhandekar012-cmyk/sagar_pro"><b>View source ↗</b></a></p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More public repositories ↗</b></summary>
+
+| Project | Focus |
+| --- | --- |
+| [Selenium WebDriver exercises](https://github.com/sagarkhandekar012-cmyk/seleniumjava-) | Java automation practice |
+| [Website testing assignment](https://github.com/sagarkhandekar012-cmyk/anudeep-assingnment) | Testing exercises |
+| [Java fundamentals](https://github.com/sagarkhandekar012-cmyk/learning-java-) | Java practice |
+| [Playwright practice](https://github.com/sagarkhandekar012-cmyk/testing_playeright) | Browser automation |
+| [Manual QA casebook](https://github.com/sagarkhandekar012-cmyk/manual_testcases_on_bigsunpage) | Structured manual test cases |
+
+</details>
+
+---
+
+<sub><b>04 / PROFESSIONAL EXPERIENCE</b></sub>
+
+## Real product. Real QA experience.
+
+### Software Tester — WDI Pvt. Ltd.
+
+<sub>December 2025 – Present · Mumbai, India</sub>
+
+| Defect ownership | Business logic validation |
+| --- | --- |
+| Reproducible defect reports, evidence, severity and priority; verify fixes and reopen unresolved defects. | Validate booking rules, pricing, role access, state changes and boundary conditions. |
+| **Integration & regression** | **API & backend investigation** |
+| Verify consistency across customer, provider and administrator workflows. | Validate responses, authentication, error handling and data accuracy. |
+| **Requirements & UI review** | **Agile collaboration** |
+| Review business requirements and compare implemented interfaces with Figma. | Participate in sprint discussions, stand-ups and defect status updates. |
+
+---
+
+<sub><b>05 / ABOUT ME</b></sub>
+
+## Quality across the entire workflow.
+
+I'm a BCA graduate and Software Tester combining functional testing, API validation, defect management and browser automation. I focus on understanding requirements, finding business-logic gaps and proving that fixes hold.
+
+**Review requirements → Design scenarios → Execute → Report evidence → Retest → Regression**
+
+---
+
+<sub><b>06 / INTERACTIVE QA LAB</b></sub>
+
+## Don't just read it. Test it.
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+<sub><b>◈ portfolio.smoke / browser</b></sub>
+
+```text
+navigation.anchors           READY
+profile.required_sections     READY
+form.email_validation         READY
+form.required_fields          READY
+layout.horizontal_overflow    READY
+```
+
+</td>
+<td width="40%" valign="middle" align="center">
+
+<h2>5 checks</h2>
+<sub>Interactive browser demo</sub><br/><br/>
+
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/#qa-lab"><img src="https://img.shields.io/badge/Run%20QA%20Lab-009379?style=for-the-badge" alt="Run QA Lab" /></a>
+
+<sub>Runs on the portfolio website.</sub>
+
+</td>
+</tr>
+</table>
+
+These are portfolio demo checks, not client test results. GitHub displays a static preview; the actual checks run on the website.
+
+---
+
+<sub><b>07 / PRACTICAL QA SHOWCASE</b></sub>
+
+## Testing in action.
+
+Explore the CI-recorded Chromium smoke test of my portfolio and its illustrated defect lifecycle.
+
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/#qa-showcase"><img src="https://img.shields.io/badge/View%20live%20demo-2D2D2D?style=for-the-badge" alt="View live demo" /></a>
+
+**Inspect → Detect → Report → Retest → Pass**
+
+---
+
+<sub><b>08 / QA FIELD NOTES</b></sub>
+
+## Lessons from testing.
+
+| Principle | Takeaway |
+| --- | --- |
+| Business rules | Test beyond the happy path: verify invalid states, permissions and boundaries. |
+| API validation | 200 OK is not enough: verify the data and expected behavior. |
+| Automation | Inspect real elements before generating selectors; review AI-generated code. |
+
+---
+
+<sub><b>09 / CURRENTLY LEARNING</b></sub>
+
+## Continuously improving.
+
+<img src="https://img.shields.io/badge/Playwright%20MCP-006C58?style=flat-square" alt="Playwright MCP" /> <img src="https://img.shields.io/badge/AI--assisted%20testing-006C58?style=flat-square" alt="AI-assisted testing" /> <img src="https://img.shields.io/badge/CI%2FCD-2D2D2D?style=flat-square" alt="CI/CD" /> <img src="https://img.shields.io/badge/k6-D94F40?style=flat-square" alt="k6" /> <img src="https://img.shields.io/badge/OWASP%20ZAP%20fundamentals-2D2D2D?style=flat-square" alt="OWASP ZAP fundamentals" />
+
+Developing deeper skills in AI-assisted automation, maintainable Page Objects, performance testing and introductory security testing.
+
+---
+
+<sub><b>10 / EDUCATION & CERTIFICATIONS</b></sub>
+
+## Foundations & continued learning.
+
+**Bachelor of Computer Application (BCA)** — Punyashlok Ahilyadevi Holkar Solapur University, 2024.
+
+| Certification | Provider |
+| --- | --- |
+| SQL and Relational Databases 101 (DB0101EN) | IBM Skills Network / Cognitive Class |
+| QA Testing | Anudip Foundation |
+| Career Edge – AI Foundation | TCS iON |
+
+[View certificates on my portfolio ↗](https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/)
+
+---
+
+<sub><b>11 / RECRUITER CONTACT</b></sub>
+
+## Let's work together.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/sagar-khandekar-623m"><img src="./assets/nexus/linkedin.svg" width="32%" alt="LinkedIn — connect"/></a>
-<a href="mailto:sagarkhandekar012@gmail.com"><img src="./assets/nexus/email.svg" width="32%" alt="Email — contact"/></a>
-<a href="https://github.com/sagarkhandekar012-cmyk?tab=repositories"><img src="./assets/nexus/github.svg" width="32%" alt="GitHub — projects"/></a>
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/favicon.svg" width="58" height="58" alt="SK"/></a>
 
-<sub>QA.NEXUS / PORTFOLIO SYSTEM / Built around real skills, not invented statistics.</sub>
+**Open to Software Tester, QA Engineer and Automation Tester opportunities.**
+
+<a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/"><img src="https://img.shields.io/badge/Portfolio-009379?style=for-the-badge" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/sagar-khandekar-623m"><img src="https://img.shields.io/badge/LinkedIn-2D2D2D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:sagarkhandekar012@gmail.com"><img src="https://img.shields.io/badge/Email-D94F40?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/resume.pdf"><img src="https://img.shields.io/badge/Resume-2D2D2D?style=for-the-badge" alt="Resume" /></a>
+
+[Send a message ↗](https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/#contact) · [View GitHub repositories ↗](https://github.com/sagarkhandekar012-cmyk?tab=repositories)
+
+<sub>Mumbai, Maharashtra, India</sub>
+
+---
+
+**TEST. VERIFY. IMPROVE.**
+
+<sub>© Sagar Rajaram Khandekar · <a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/">Official portfolio</a></sub>
 
 </div>
