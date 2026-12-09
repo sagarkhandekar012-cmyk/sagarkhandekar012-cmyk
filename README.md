@@ -5,6 +5,8 @@
 
 **Sagar Rajaram Khandekar.**
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=1200&color=009379&center=true&vCenter=true&width=720&height=34&lines=TEST.+VERIFY.+IMPROVE.;Playwright+MCP+%2F+TypeScript+%2F+POM;CI%2FCD+%2F+Cross-browser+Automation;Manual+QA+%2F+REST+API+%2F+Performance" alt="Test. Verify. Improve. Playwright MCP, TypeScript, POM, CI/CD, API and performance testing"/>
+
 [About](#quality-across-the-entire-workflow) · [Skills](#skills--expertise) · [Work](#selected-professional-work) · [Automation](#from-test-cases-to-test-code) · [QA Lab](#dont-just-read-it-test-it) · [Contact](#lets-work-together)
 
 </div>
@@ -50,18 +52,42 @@ Hi, I'm **Sagar Rajaram Khandekar.** I have 1 year of professional QA experience
 
 ### Tools I work with
 
+<div align="center">
+
 <table>
 <tr>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/playwright.svg" width="40" height="40" alt="Playwright"/><br/><sub><b>Playwright</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/selenium.svg" width="40" height="40" alt="Selenium"/><br/><sub><b>Selenium</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/postman.svg" width="40" height="40" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/java.svg" width="40" height="40" alt="Java"/><br/><sub><b>Java</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/typescript.svg" width="40" height="40" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/githubactions.svg" width="40" height="40" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/jira.svg" width="40" height="40" alt="Jira"/><br/><sub><b>Jira</b></sub></td>
-<td align="center" width="105"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/k6.svg" width="40" height="40" alt="k6"/><br/><sub><b>k6</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/playwright.svg" width="42" height="42" alt="Playwright"/><br/><sub><b>Playwright</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/typescript.svg" width="42" height="42" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcopilot/githubcopilot-original.svg" width="42" height="42" alt="GitHub Copilot"/><br/><sub><b>GitHub Copilot</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/githubactions.svg" width="42" height="42" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/selenium.svg" width="42" height="42" alt="Selenium"/><br/><sub><b>Selenium</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/postman.svg" width="42" height="42" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/java.svg" width="42" height="42" alt="Java"/><br/><sub><b>Java</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/k6.svg" width="42" height="42" alt="k6"/><br/><sub><b>k6</b></sub></td>
+<td align="center" width="120"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/brands/jira.svg" width="42" height="42" alt="Jira"/><br/><sub><b>Jira</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git"/><br/><sub><b>Git</b></sub></td>
+<td align="center" width="120"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" height="42" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original.svg" width="42" height="42" alt="npm"/><br/><sub><b>npm</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" width="42" height="42" alt="Maven"/><br/><sub><b>Maven</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" height="42" alt="C"/><br/><sub><b>C</b></sub></td>
+<td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++"/><br/><sub><b>C++</b></sub></td>
 </tr>
 </table>
+
+<img src="https://img.shields.io/badge/Playwright_MCP-AI--assisted-009379?style=flat-square" alt="Playwright MCP"/> <img src="https://img.shields.io/badge/TestNG-Java_QA-2D2D2D?style=flat-square" alt="TestNG"/> <img src="https://img.shields.io/badge/Allure-Reporting-009379?style=flat-square" alt="Allure"/> <img src="https://img.shields.io/badge/OWASP_ZAP-Fundamentals-D94F40?style=flat-square" alt="OWASP ZAP"/> <img src="https://img.shields.io/badge/Bugzilla-Defects-2D2D2D?style=flat-square" alt="Bugzilla"/> <img src="https://img.shields.io/badge/LambdaTest-Cross--browser-009379?style=flat-square" alt="LambdaTest"/> <img src="https://img.shields.io/badge/Google_Sheets-Bug_tracking-188038?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"/>
+
+</div>
+
 
 ---
 
@@ -211,17 +237,7 @@ TypeScript, Playwright MCP, VS Code Copilot Agent Mode, MCP-first context files 
 
 ### Automated quality gates
 
-```text
- PUSH / SCHEDULE / MANUAL / EVENT
-                  |
-       SECRETS + CONCURRENCY
-                  |
-        READ-ONLY SMOKE CHECKS
-          /       |        \
-    Chromium   Firefox    WebKit
-          \       |        /
-          HTML REPORT + ARTIFACTS
-```
+<img src="./assets/nexus/ci.svg" width="100%" alt="Animated CI workflow: push, schedule, manual and event triggers; secrets and concurrency; read-only smoke checks; Chromium, Firefox, WebKit and HTML reports"/>
 
 GitHub Actions workflows with safe execution defaults, secure secret handling, cross-browser testing and retained reports.
 
@@ -296,6 +312,8 @@ GitHub Actions workflows with safe execution defaults, secure secret handling, c
 ## Quality across the entire workflow.
 
 I'm a BCA graduate and Software Tester combining functional testing, API validation, defect management and browser automation. I focus on understanding requirements, finding business-logic gaps and proving that fixes hold.
+
+<img src="./assets/pipeline.svg" width="100%" alt="Animated quality pipeline: understand, design, execute, investigate, verify and automate"/>
 
 **Review requirements → Design scenarios → Execute → Report evidence → Retest → Regression**
 
@@ -375,6 +393,8 @@ Developing deeper skills in AI-assisted automation, maintainable Page Objects, p
 
 ## Foundations & continued learning.
 
+<img src="./assets/nexus/journey.svg" width="100%" alt="Animated career trajectory from BCA to professional QA and AI-assisted automation"/>
+
 **Bachelor of Computer Application (BCA)** — Punyashlok Ahilyadevi Holkar Solapur University, 2024.
 
 | Certification | Provider |
@@ -390,6 +410,8 @@ Developing deeper skills in AI-assisted automation, maintainable Page Objects, p
 <sub><b>11 / RECRUITER CONTACT</b></sub>
 
 ## Let's work together.
+
+<img src="./assets/nexus/footer.svg" width="100%" alt="Animated quality verification symbol: find the failure, prove the fix, automate the repeat"/>
 
 <div align="center">
 
