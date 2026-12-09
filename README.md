@@ -329,13 +329,16 @@ I'm a BCA graduate and Software Tester combining functional testing, API validat
 
 <sub><b>◈ portfolio.smoke / browser</b></sub>
 
-```text
-navigation.anchors           READY
-profile.required_sections     READY
-form.email_validation         READY
-form.required_fields          READY
-layout.horizontal_overflow    READY
-```
+<table>
+<thead><tr><th align="left">Check</th><th align="center">Status</th></tr></thead>
+<tbody>
+<tr><td><code>navigation.anchors</code></td><td align="center"><sub><b>READY</b></sub></td></tr>
+<tr><td><code>profile.required_sections</code></td><td align="center"><sub><b>READY</b></sub></td></tr>
+<tr><td><code>form.email_validation</code></td><td align="center"><sub><b>READY</b></sub></td></tr>
+<tr><td><code>form.required_fields</code></td><td align="center"><sub><b>READY</b></sub></td></tr>
+<tr><td><code>layout.horizontal_overflow</code></td><td align="center"><sub><b>READY</b></sub></td></tr>
+</tbody>
+</table>
 
 </td>
 <td width="40%" valign="middle" align="center">
