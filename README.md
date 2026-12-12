@@ -20,7 +20,7 @@
 <sub><b>MANUAL TESTING / API TESTING / AUTOMATION TESTING</b></sub>
 
 <p><img src="https://img.shields.io/badge/Open%20to%20QA%20opportunities-009379?style=flat-square" alt="Open to QA opportunities" /></p>
-<h1>Software<br/>Tester</h1>
+<h1>Software<br/>Tester.</h1>
 
 Hi, I'm **Sagar Rajaram Khandekar.** I have 1 year of professional QA experience at WDI Pvt. Ltd., testing web and mobile applications and building automation with Playwright and Selenium.
 
