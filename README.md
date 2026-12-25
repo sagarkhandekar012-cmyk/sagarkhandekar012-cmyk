@@ -3,7 +3,7 @@
 
 <a href="https://sagarkhandekar012-cmyk.github.io/sagarkhandekar/"><img src="https://raw.githubusercontent.com/sagarkhandekar012-cmyk/sagarkhandekar/565116969440064945acfe6bbd59786649572b4e/static/favicon.svg" width="54" height="54" alt="SK logo"/></a>
 
-**Sagar Rajaram Khandekar.**
+**Sagar Rajaram Khandekar**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=1200&color=009379&center=true&vCenter=true&width=720&height=34&lines=TEST.+VERIFY.+IMPROVE.;Playwright+MCP+%2F+TypeScript+%2F+POM;CI%2FCD+%2F+Cross-browser+Automation;Manual+QA+%2F+REST+API+%2F+Performance" alt="Test. Verify. Improve. Playwright MCP, TypeScript, POM, CI/CD, API and performance testing"/>
 
